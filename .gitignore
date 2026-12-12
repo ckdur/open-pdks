@@ -10,6 +10,10 @@ __pycache__
 *_install.log
 *_migrate.log
 make.log
+*_make.log
+
+# staging area of the ics55 PDK
+/ics55/ics55/
 
 # autotools artifacts
 **/Makefile
